@@ -1,0 +1,13 @@
+DROP TABLE Factura;
+DROP TABLE Envio;
+DROP TABLE Pago_Efectivo;
+DROP TABLE Pago_Tarjeta;
+DROP TABLE Metodo_Pago;
+DROP TABLE Destinatario;
+DROP TABLE Remitente;
+DROP TABLE Estado;
+DROP TABLE Camion;
+DROP TABLE Calificacion;
+DROP TABLE Conductor;
+DROP TABLE Cliente;
+DROP TABLE Usuario;

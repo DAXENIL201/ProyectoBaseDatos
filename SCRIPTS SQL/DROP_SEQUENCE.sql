@@ -1,0 +1,12 @@
+DROP SEQUENCE Inc_Factura;
+DROP SEQUENCE Inc_Envio;
+DROP SEQUENCE Inc_Pago_Efectivo;
+DROP SEQUENCE Inc_Pago_Tarjeta;
+DROP SEQUENCE Inc_Metodo_Pago;
+DROP SEQUENCE Inc_Destinatario;
+DROP SEQUENCE Inc_Remitente;
+DROP SEQUENCE Inc_Camion;
+DROP SEQUENCE Inc_Calificacion;
+DROP SEQUENCE Inc_Conductor;
+DROP SEQUENCE Inc_Cliente;
+DROP SEQUENCE Inc_Usuario;
